@@ -1,8 +1,7 @@
 # XMLCC
 
 
-`     // example how to generate, view, and write content in XML (HTML)
-      DOM::Root* xml = 0;
+     `DOM::Root* xml = 0;
       xml = new DOM::Root( "xmlcc.html", new DOM::Doctype( ),
         new DOM::Comment( "XMLCC 1.00 20150101 Amara Faith" ),
         new DOM::Element( "html",
