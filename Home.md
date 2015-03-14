@@ -7,4 +7,4 @@ Two parsers are available: a simple API for XML (SAX) parser for an event based 
 This library is - yet - a non validating, not speed optimized, and explicit not dealing with file encodings; those are overcome by C++'s local standard template libraries (STL). It just provides an easy access to XML files.
 
 ### Eamples
-Have a look at [main.cpp](https://github.com/cscheiblich/xmlcc/blob/master/source/main.cpp) for examples of XML generation and parsing.
+Have a look at the [News](https://github.com/cscheiblich/JWave/wiki/News) and at [main.cpp](https://github.com/cscheiblich/xmlcc/blob/master/source/main.cpp) for examples of XML generation and parsing.
